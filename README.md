@@ -33,12 +33,14 @@ A real-time computer vision system that detects abandoned objects in video strea
 
 ## Basic Usage
 
+- Add the test video path to main.go
+
 ```bash
 go run main.go
 ```
 
 The system will:
-- Load the test image from the specified path
+- Load the test video from the specified path in main.go
 - Process it through the detection pipeline
 - Save results to `live_video_output/result.jpg`
 
